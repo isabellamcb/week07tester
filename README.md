@@ -1,3 +1,9 @@
+echo '# CS2031 Week07 - Flight Booking API
+
+##Integrantes:
+- Isabella Castillo Braschi
+
+
 # Week07 Tester
 
 This project is meant to test week 7 exercise and verify how many goals were successfully accomplished.
